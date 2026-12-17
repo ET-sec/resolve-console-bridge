@@ -12,7 +12,7 @@ Workspace menu still runs Lua. This bridge runs there, inside Resolve, and answe
 over an authenticated loopback socket, so Claude Code, Claude Desktop or Cursor can reach the
 scripting API on the free edition: projects, timelines, render presets, the render queue.
 
-Built by [Emmanuel Tigoue](https://et-sec.github.io/portfolio/), who uses it every day to edit
+Built by [Emmanuel Tigoue](https://emmanueltigoue.com/), who uses it every day to edit
 and publish short-form video. It is short enough to read before you paste it into your editor.
 
 ```mermaid
